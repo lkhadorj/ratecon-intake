@@ -1,0 +1,43 @@
+{
+  "name": "ratecon-intake",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Reads freight rate confirmations (PDFs and emails) with an LLM, shows a preview, and only then writes to Postgres. Money fields are write-protected.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.ts",
+    "start": "node src/main.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check .",
+    "format": "biome check --write .",
+    "check": "npm run lint && npm run typecheck && npm test",
+    "eval": "node scripts/eval.ts",
+    "samples": "node scripts/make-samples.ts",
+    "record": "node scripts/record.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0",
+    "@fastify/multipart": "^10.1.9",
+    "@fastify/static": "^11.0.0",
+    "fastify": "^5.12.8",
+    "pg": "^8.23.1",
+    "postal-mime": "^4.2.1",
+    "unpdf": "^2.2.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.10",
+    "@types/node": "^26.6.11",
+    "@types/pdfkit": "^0.17.7",
+    "@types/pg": "^8.23.1",
+    "embedded-postgres": "^18.7.0-beta.19",
+    "pdfkit": "^0.21.0",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
