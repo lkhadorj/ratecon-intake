@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rate confirmation intake</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="top__titles">
+        <h1>Rate confirmation intake</h1>
+        <p>Read, check, preview. Nothing is written until you commit.</p>
+      </div>
+      <button id="upload" class="btn btn--primary" type="button" aria-label="Upload a PDF or an email">Upload</button>
+      <input id="file" type="file" accept=".pdf,.eml,application/pdf,message/rfc822" hidden />
+    </header>
+
+    <main class="layout">
+      <nav class="card rail" aria-label="Sample documents">
+        <h2 class="card__title">Sample documents</h2>
+        <ul id="samples" class="rows"></ul>
+      </nav>
+
+      <div class="work">
+        <section id="preview" class="card preview" aria-live="polite"></section>
+        <section class="card">
+          <header class="card__head">
+            <h2 class="card__title">Loads on file</h2>
+            <span id="load-count" class="count"></span>
+          </header>
+          <ul id="loads" class="rows"></ul>
+        </section>
+      </div>
+    </main>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
