@@ -1,0 +1,7 @@
+# Source is LF on every machine, so the formatter agrees with a clone on Windows.
+* text=auto eol=lf
+
+# Sample documents and pictures are kept byte for byte.
+*.pdf binary
+*.png binary
+*.eml -text
