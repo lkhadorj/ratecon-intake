@@ -1,0 +1,37 @@
+{
+  "orderId": "TP-118845",
+  "brokerName": "Tallpine Vehicle Logistics",
+  "vehicles": [
+    {
+      "description": "2022 Honda CR-V",
+      "vin": "2HKRW2H51XNH60456"
+    },
+    {
+      "description": "2022 Ford F-150",
+      "vin": "1FTFW1E53XNF70312"
+    },
+    {
+      "description": "2020 Chevrolet Malibu",
+      "vin": "1G1ZD5ST2XLF07891"
+    }
+  ],
+  "pickup": {
+    "name": "Bayou Sample Wholesale Yard",
+    "address": "9400 Sample Freight Rd",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77029",
+    "date": "2026-12-10"
+  },
+  "delivery": {
+    "name": "Peachtree Example Auto Group",
+    "address": "3120 Example Industrial Way",
+    "city": "Atlanta",
+    "state": "GA",
+    "zip": "30318",
+    "date": "2026-12-13"
+  },
+  "carrierPay": 2400,
+  "brokerFee": null,
+  "paymentTerms": "Check on delivery"
+}

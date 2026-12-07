@@ -1,0 +1,29 @@
+{
+  "orderId": "KH-40652",
+  "brokerName": "Keelhaven Auto Logistics",
+  "vehicles": [
+    {
+      "description": "2021 Toyota Camry",
+      "vin": "4T1G11AK1XMU01234"
+    }
+  ],
+  "pickup": {
+    "name": "Alamo Sample Auto Auction",
+    "address": "1200 Example Pkwy",
+    "city": "San Antonio",
+    "state": "TX",
+    "zip": "78219",
+    "date": "2026-12-09"
+  },
+  "delivery": {
+    "name": "Front Range Sample Motors",
+    "address": "845 Test Ave",
+    "city": "Denver",
+    "state": "CO",
+    "zip": "80216",
+    "date": "2026-12-12"
+  },
+  "carrierPay": 1150,
+  "brokerFee": null,
+  "paymentTerms": "ACH, 5 business days after delivery"
+}

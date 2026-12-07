@@ -1,0 +1,29 @@
+{
+  "orderId": "RR-58377",
+  "brokerName": "Redrock Auto Dispatch",
+  "vehicles": [
+    {
+      "description": "2020 Ram 1500",
+      "vin": "1C6SRFFT5XLN67890"
+    }
+  ],
+  "pickup": {
+    "name": "Red Dirt Sample Fleet Sales",
+    "address": "7100 Example Reno Ave",
+    "city": "Oklahoma City",
+    "state": "OK",
+    "zip": "73127",
+    "date": "2026-12-15"
+  },
+  "delivery": {
+    "name": "Prairie Test Truck Center",
+    "address": "3300 Sample Kellogg Dr",
+    "city": "Wichita",
+    "state": "KS",
+    "zip": "67218",
+    "date": "2026-12-13"
+  },
+  "carrierPay": 500,
+  "brokerFee": null,
+  "paymentTerms": "COD - cash or certified funds"
+}

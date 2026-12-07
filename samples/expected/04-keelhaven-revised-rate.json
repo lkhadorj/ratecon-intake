@@ -1,0 +1,29 @@
+{
+  "orderId": "KH-40718",
+  "brokerName": "Keelhaven Auto Logistics",
+  "vehicles": [
+    {
+      "description": "2023 Kia Telluride",
+      "vin": "5XYP5DHC2XPG34567"
+    }
+  ],
+  "pickup": {
+    "name": "Gulf Sample Auto Auction",
+    "address": "16500 Example Port Rd",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77015",
+    "date": "2026-12-08"
+  },
+  "delivery": {
+    "name": "Lakeshore Example Imports",
+    "address": "2750 Test Halsted St",
+    "city": "Chicago",
+    "state": "IL",
+    "zip": "60608",
+    "date": "2026-12-11"
+  },
+  "carrierPay": 1650,
+  "brokerFee": null,
+  "paymentTerms": "ACH, 5 business days after delivery"
+}

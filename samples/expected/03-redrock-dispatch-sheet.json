@@ -1,0 +1,33 @@
+{
+  "orderId": "RR-58213",
+  "brokerName": "Redrock Auto Dispatch",
+  "vehicles": [
+    {
+      "description": "2019 Nissan Altima",
+      "vin": "1N4BL4BV8XKC12345"
+    },
+    {
+      "description": "2017 Jeep Cherokee",
+      "vin": "1C4PJMCB0XHW56789"
+    }
+  ],
+  "pickup": {
+    "name": "Trinity Sample Auto Auction",
+    "address": "2200 Example Loop",
+    "city": "Dallas",
+    "state": "TX",
+    "zip": "75212",
+    "date": "2026-12-08"
+  },
+  "delivery": {
+    "name": "Heartland Test Motors",
+    "address": "615 Sample Station Dr",
+    "city": "Kansas City",
+    "state": "MO",
+    "zip": "64120",
+    "date": "2026-12-10"
+  },
+  "carrierPay": 1350,
+  "brokerFee": null,
+  "paymentTerms": "COD - cash or certified funds"
+}

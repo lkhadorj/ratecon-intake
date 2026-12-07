@@ -1,0 +1,29 @@
+{
+  "orderId": "FH-7730",
+  "brokerName": "Fernhollow Carhaul Brokers",
+  "vehicles": [
+    {
+      "description": "2018 Subaru Outback",
+      "vin": "4S4BSANC7XJ323456"
+    }
+  ],
+  "pickup": {
+    "name": "Riverbend Sample Terminal",
+    "address": "480 Example Wharf St",
+    "city": "Memphis",
+    "state": "TN",
+    "zip": "38106",
+    "date": "2026-12-11"
+  },
+  "delivery": {
+    "name": null,
+    "address": "1908 Test Orchard Ln",
+    "city": "Louisville",
+    "state": "KY",
+    "zip": "40218",
+    "date": "2026-12-12"
+  },
+  "carrierPay": 450,
+  "brokerFee": null,
+  "paymentTerms": "Zelle on delivery"
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "file": "01-keelhaven-rate-confirmation.pdf",
+    "shows": "A clean document for an order that is not on file: a new load."
+  },
+  {
+    "file": "02-tallpine-three-vehicles.pdf",
+    "shows": "Three vehicles. One VIN is mistyped on the page, and its check digit gives it away."
+  },
+  {
+    "file": "03-redrock-dispatch-sheet.pdf",
+    "shows": "The paperwork for a load booked by phone: it fills the blanks and replaces nothing."
+  },
+  {
+    "file": "04-keelhaven-revised-rate.pdf",
+    "shows": "A revised confirmation with a lower rate than the load on file. Pay is not changed."
+  },
+  {
+    "file": "05-fernhollow-second-leg.pdf",
+    "shows": "An order number that is on file, on a route that continues it: a second leg, not a duplicate."
+  },
+  {
+    "file": "06-tallpine-customer-price.pdf",
+    "shows": "Three amounts on one page: the customer price, the broker fee and the carrier pay."
+  },
+  {
+    "file": "07-redrock-date-typo.pdf",
+    "shows": "The delivery date printed on the page is before the pickup date."
+  },
+  {
+    "file": "08-email-forwarded-confirmation.eml",
+    "shows": "An email carrying document 01 again: the same file is recognised, not read twice."
+  },
+  {
+    "file": "09-email-two-attachments.eml",
+    "shows": "An email with a PDF and a signature image: the PDF is read, the image is listed as skipped."
+  }
+]
